@@ -101,7 +101,7 @@
 {
   width: 600;
   height: 1000px;
-  background-color: white;
+  background-color: rgb(161, 146, 78);
   position: fixed;
   top: 200px;
   left: 700px;
@@ -111,7 +111,7 @@
 {
   width: 600;
   height: 1000px;
-  background-color: white;
+  background-color: rgb(161, 146, 78);
   position: fixed;
   top: 200px;
   right: 650px;
