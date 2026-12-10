@@ -18,7 +18,7 @@
   }
 }
 
-@media (max-width: 430px) {
+/* @media (max-width: 430px) {
   .coverpage {
     width: 222;
     height: 370px;
@@ -26,7 +26,7 @@
     top: 74px;
     left: 370px;
   }
-}
+}*/
 
 .titletext
 {
@@ -45,7 +45,7 @@
   }
 }
 
-@media (max-width: 430px) {
+/*@media (max-width: 430px) {
   .titletext {
     position: fixed;
     top: 240px;
@@ -53,6 +53,7 @@
     margin: 0 auto;
   }
 }
+*/
 
 a:visited {
 color: black;
