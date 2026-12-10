@@ -8,12 +8,31 @@
     left: 1000px;
 }
 
+@media (max-width: 1024px) {
+  .coverpage {
+    width: 318px;
+    height: 530px;
+    position: fixed;
+    top: 106px;
+    left: 530px;
+  }
+}
+
 .titletext
 {
     position: fixed;
     top: 650px;
     left: 1180px;
     margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .titletext {
+    position: fixed;
+    top: 344px;
+    left: 625px;
+    margin: 0 auto;
+  }
 }
 
 a:visited {
